@@ -1,0 +1,62 @@
+{
+  "name": "@payzu/gateway",
+  "version": "0.1.0",
+  "description": "SDK oficial Node.js da API PayZu Gateway: faturas, assinaturas, planos, clientes, cartões, links de pagamento, contestações e webhooks.",
+  "keywords": [
+    "payzu",
+    "gateway",
+    "pagamentos",
+    "payments",
+    "pix",
+    "cartao",
+    "boleto",
+    "brasil",
+    "sdk",
+    "api"
+  ],
+  "homepage": "https://docs.payzu.com.br",
+  "bugs": "https://suporte.payzu.com.br",
+  "license": "MIT",
+  "author": "PayZu <suporte@payzu.com.br>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/payzu/payzu-gateway-node.git"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "AGENTS.md",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json && node -e \"fs.writeFileSync('dist/esm/package.json', JSON.stringify({ type: 'module' }))\"",
+    "prepack": "npm run build",
+    "test": "node -e \"require('@payzu/gateway')\" && node --input-type=module -e \"await import('@payzu/gateway')\""
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
