@@ -65,7 +65,7 @@ export interface AccountCapabilitiesCreditCard {
      */
     threeDSecure: InvoicePaymentSettingsCreditCardThreeDSecure;
     /**
-     * Disponibilidade do tokenizador no navegador para a conta.
+     * Disponibilidade da tokenização na adquirente para a conta.
      * @type {UpdateCustomerRequestNotifications}
      * @memberof AccountCapabilitiesCreditCard
      */

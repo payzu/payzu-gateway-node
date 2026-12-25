@@ -91,7 +91,7 @@ export interface CheckoutCreateSubscriptionRequest {
      */
     customer: CreateInvoiceRequestCustomer;
     /**
-     * PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.
+     * PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.
      * @type {string}
      * @memberof CheckoutCreateSubscriptionRequest
      */

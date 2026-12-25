@@ -40,7 +40,7 @@ export interface SaveCustomerCardRequest {
      */
     card?: SaveCustomerCardRequestCard;
     /**
-     * CardToken permanente emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token e card.
+     * CardToken permanente, emitido pela tokenização na adquirente na sessão criada com tokenize=true. Mutuamente exclusivo com card_token e card.
      * @type {string}
      * @memberof SaveCustomerCardRequest
      */
@@ -52,13 +52,13 @@ export interface SaveCustomerCardRequest {
      */
     lastDigits?: string;
     /**
-     * 6 primeiros dígitos (BIN) retornados pelo tokenizador no navegador.
+     * 6 primeiros dígitos (BIN) retornados pela tokenização na adquirente.
      * @type {string}
      * @memberof SaveCustomerCardRequest
      */
     bin?: string;
     /**
-     * Bandeira do cartão (ex.: Visa, Master, Elo) informada pelo tokenizador no navegador.
+     * Bandeira do cartão (ex.: Visa, Master, Elo) informada pela tokenização na adquirente.
      * @type {string}
      * @memberof SaveCustomerCardRequest
      */
